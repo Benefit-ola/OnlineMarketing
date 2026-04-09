@@ -1,14 +1,12 @@
 import Navbar from "../../NavBar/Navbar";
 
-type Props = {
-  children: React.ReactNode;
-};
-
 export default function MainLayout({ children }: Props) {
   return (
-    <div className="bg-[#e6d8cc] text-[#3e2f2b]">
-      <Navbar/>
-      {children}
+    <div className="bg-[#f3efe9] text-[#3e2f2b] min-h-screen">
+      <Navbar />
+      <main className="pt-24">
+        {children}
+      </main>
     </div>
   );
 }

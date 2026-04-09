@@ -26,15 +26,12 @@ export default function Navbar() {
     setOpen(false);
   };
 
-  // detect hero section
   useEffect(() => {
     const onScroll = () => {
       const hero = document.getElementById("home");
       if (!hero) return;
 
       const rect = hero.getBoundingClientRect();
-
-      // still inside hero
       setOnHero(rect.bottom > 100);
     };
 
@@ -44,7 +41,6 @@ export default function Navbar() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  // active section observer
   useEffect(() => {
     const observer = new IntersectionObserver(
       (entries) => {
@@ -70,17 +66,23 @@ export default function Navbar() {
       className={`fixed top-0 left-0 w-full z-50 px-6 md:px-12 py-6 flex justify-between items-center font-serif transition-all duration-300
       ${
         onHero
-          ? "text-black/70 bg-transparent"
-          : "text-black bg-[#e6d8cc]/80 backdrop-blur-md shadow-sm"
+          ? "text-black/80 bg-transparent"
+          : "text-black bg-[#e6d8cc]/90 backdrop-blur-md shadow-sm"
       }`}
     >
-      {/* Desktop Links */}
+      {/* Desktop */}
       <div className="hidden md:flex gap-10 uppercase tracking-widest text-xs md:text-sm">
 
         {links.map((link) => (
           <button
             key={link.id}
-            onClick={() => handleScroll(link.id)}
+            onClick={() => {
+              if (link.id === "project") {
+                window.location.href = "/projects"; // ✅ FIX FOR VITE
+              } else {
+                handleScroll(link.id);
+              }
+            }}
             className={`transition duration-300 ${
               active === link.id
                 ? "text-black font-bold border-b border-black pb-1"
@@ -93,10 +95,7 @@ export default function Navbar() {
       </div>
 
       {/* Mobile */}
-      <button
-        className="md:hidden text-2xl"
-        onClick={() => setOpen(!open)}
-      >
+      <button className="md:hidden text-2xl" onClick={() => setOpen(!open)}>
         ☰
       </button>
 
@@ -106,7 +105,13 @@ export default function Navbar() {
           {links.map((link) => (
             <button
               key={link.id}
-              onClick={() => handleScroll(link.id)}
+              onClick={() => {
+                if (link.id === "project") {
+                  window.location.href = "/projects"; // ✅ FIX FOR VITE
+                } else {
+                  handleScroll(link.id);
+                }
+              }}
               className={`text-left transition ${
                 active === link.id
                   ? "text-black font-bold"

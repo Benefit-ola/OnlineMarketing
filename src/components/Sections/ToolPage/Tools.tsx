@@ -52,7 +52,7 @@ export default function Tools() {
   ];
 
   return (
-    <main className="pt-32 pb-24 px-6 md:px-16 bg-[#F5F2F0] max-w-screen-2xl mx-auto min-h-screen flex flex-col items-center">
+    <main className="pt-32 pb-24 px-6 md:px-16 bg-[#e6e0db] max-w-screen-2xl mx-auto min-h-screen flex flex-col items-center">
       
       {/* HEADER */}
       <header className="mb-20 text-center">

@@ -3,7 +3,7 @@ import Container from "../../Container/Container";
 
 export default function About() {
   return (
-    <section className="relative min-h-screen overflow-hidden bg-[#efebe5]">
+    <section className="relative min-h-screen overflow-hidden bg-[#e6e0db]">
 
       <Container>
         <div className="relative min-h-screen flex items-end justify-center py-10">

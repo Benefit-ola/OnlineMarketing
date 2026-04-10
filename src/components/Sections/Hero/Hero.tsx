@@ -8,7 +8,7 @@ import HeroImg from "../../../assets/Hero.jpeg";
 
 export default function Hero() {
   return (
-    <section className="relative min-h-screen overflow-hidden bg-[#f3efe9]">
+    <section className="relative min-h-screen overflow-hidden bg-[#e6e0db]">
 
       {/* Decorative background circle */}
       <BackgroundCircle />

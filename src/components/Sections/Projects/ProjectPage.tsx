@@ -1,6 +1,5 @@
 import { Link } from "react-router-dom";
 
-
 const projects = [
   { title: "TikTok Growth", slug: "tiktok" },
   { title: "Instagram Strategy", slug: "instagram" },
@@ -14,7 +13,7 @@ export default function ProjectsPage() {
 
       <div className="grid md:grid-cols-3 gap-8">
         {projects.map((project) => (
-          <Link key={project.slug} to={`/projects/${project.slug}`}>
+          <Link key={project.slug} to={`/case-studies/${project.slug}`}>
             <div className="p-6 border border-black/20 rounded-xl hover:scale-105 transition cursor-pointer">
               <h2 className="text-xl font-semibold">{project.title}</h2>
             </div>

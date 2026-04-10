@@ -1,4 +1,4 @@
-import WorkExperience from "../../pages/WorkExperience/WorkExperience";
+
 
 type Props = {
   title: string;
@@ -22,7 +22,7 @@ export default function Projects({
   return (
     
     <main className="relative min-h-screen flex mt-8 flex-col lg:flex-row overflow-hidden px-6 md:px-12 py-10">
-      <WorkExperience/>
+      
 
       {/* Decorative Circle */}
       <div className="absolute w-[500px] h-[500px] border border-black/10 rounded-full top-[-100px] left-[-100px]" />

@@ -124,7 +124,7 @@ export default function Contact() {
 
               </div>
 
-              <p className="text-xs text-black/45 mt-3">
+              <p className="text-lg text-black/45 mt-3">
                 Click an icon to go straight to my pages.
               </p>
             </div>
@@ -134,11 +134,11 @@ export default function Contact() {
           {/* RIGHT IMAGE */}
           <div className="relative z-10 flex items-center justify-center">
             <div className="absolute w-[320px] h-[320px] md:w-[420px] md:h-[420px] bg-[#d5c9bd] rounded-full" />
-            <img
+            {/* <img
               src={HeroImg}
               alt="Contact"
               className="relative w-[300px] md:w-[380px] lg:w-[440px] object-cover drop-shadow-md"
-            />
+            /> */}
           </div>
 
         </div>

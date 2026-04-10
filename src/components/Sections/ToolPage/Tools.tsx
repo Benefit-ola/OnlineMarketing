@@ -65,19 +65,19 @@ export default function Tools() {
       </header>
 
       {/* GRID */}
-      <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-x-10 gap-y-16 w-full max-w-6xl">
+      <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-x-6 gap-y-8 w-full max-w-6xl">
         {tools.map((tool, index) => (
           <div
             key={index}
             className="flex flex-col items-center text-center group cursor-pointer"
           >
             {/* IMAGE CARD */}
-            <div className="w-28 h-36 md:w-36 md:h-48 mb-5 overflow-hidden rounded-2xl bg-white/40 backdrop-blur-sm shadow-sm transition-all duration-500 group-hover:shadow-xl">
+            <div className="w-28 h-36 md:w-36 md:h-48 mb-5 overflow-hidden  backdrop-blur-sm  transition-all duration-500 group-hover:shadow-xl">
               
               <img
                 src={tool.img}
                 alt={tool.title}
-                className="w-full h-full object-cover transition duration-500 group-hover:scale-110"
+                className="w-full h-full object-cover transition rounded-full duration-500 group-hover:scale-110"
               />
             </div>
 

@@ -8,7 +8,9 @@ const links = [
   { id: "project", label: "Project" },
   { id: "tools", label: "Tools" },
   { id: "contact", label: "Contact" },
+   { id: "services", label: "Services" },
 ];
+
 
 export default function Navbar() {
   const [active, setActive] = useState("home");
